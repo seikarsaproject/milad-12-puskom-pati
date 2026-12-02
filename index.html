@@ -296,6 +296,266 @@
             .btn-gold { padding: 10px 25px; font-size: 0.95rem; }
         }
             .no-aos [data-aos] { opacity: 1 !important; transform: none !important; }
+
+        /* =======================================================
+           RESPONSIVE POLISH — keep PUSKOM green/gold identity
+           ======================================================= */
+        html { scroll-behavior: smooth; }
+        body { overflow-x: hidden; }
+        img { max-width: 100%; }
+        .card-elegant { overflow: hidden; }
+        .guest-card { overflow-wrap: anywhere; }
+        .logo-item img { width: 100%; height: 100%; object-fit: contain; }
+
+        @media (max-width: 768px) {
+            #splash-screen { padding: 24px; }
+            .splash-logo { max-width: min(280px, 82vw); }
+            #cover {
+                min-height: 100svh;
+                padding: 18px 14px max(28px, env(safe-area-inset-bottom));
+                background-position: center bottom;
+            }
+            #cover .container { padding-inline: 0; }
+            .glass-panel {
+                width: min(94vw, 430px);
+                padding: 24px 18px 22px;
+                border-radius: 22px;
+                background: linear-gradient(180deg, rgba(31,54,42,0.52), rgba(31,54,42,0.38));
+                box-shadow: 0 18px 42px rgba(0,0,0,0.42), inset 0 0 0 1px rgba(229,193,88,0.12);
+            }
+            .glass-panel h1 { font-size: clamp(1.65rem, 8vw, 2.05rem) !important; }
+            .glass-panel h2 { font-size: clamp(1.15rem, 5.6vw, 1.45rem) !important; overflow-wrap: anywhere; }
+            .btn-gold { width: min(100%, 300px); min-height: 48px; }
+
+            #main-content section { overflow-x: clip; }
+            #main-content .container { padding-inline: 18px; }
+            #main-content section.min-vh-100 {
+                min-height: auto !important;
+                padding: 72px 0 42px !important;
+            }
+            .card-elegant {
+                padding: 30px 20px;
+                border-radius: 18px;
+            }
+            .card-elegant::before { inset: 8px; border-radius: 12px; }
+            .card-elegant p { font-size: 0.98rem !important; line-height: 1.75 !important; }
+            .card-elegant h2 { font-size: clamp(1.35rem, 6.4vw, 1.75rem); line-height: 1.25; }
+            .card-elegant h3 { font-size: clamp(1.25rem, 5.8vw, 1.55rem); }
+            .card-elegant .btn { width: 100%; min-height: 46px; }
+
+            #countdown-wrapper {
+                display: grid !important;
+                grid-template-columns: repeat(4, minmax(0, 1fr));
+                gap: 8px !important;
+                max-width: 430px;
+                margin-inline: auto;
+            }
+            .countdown-box {
+                min-width: 0;
+                padding: 12px 4px;
+                border-radius: 12px;
+            }
+            .countdown-box h2 { font-size: clamp(1.15rem, 6vw, 1.55rem); }
+            .countdown-box small { font-size: 0.68rem; letter-spacing: 0.04em; }
+
+            .logo-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+                gap: 10px;
+            }
+            .logo-item {
+                width: 100%;
+                height: auto;
+                aspect-ratio: 1;
+                padding: 8px;
+                border-radius: 12px;
+            }
+
+            #daftar-ucapan { max-height: none; padding-right: 0; overflow: visible; }
+            .guest-card { padding: 16px; border-radius: 14px; }
+            .guest-card .d-flex.justify-content-between {
+                align-items: flex-start !important;
+                gap: 8px;
+            }
+            .guest-info strong { line-height: 1.25; }
+            .guest-info .badge { flex: 0 0 auto; margin-top: 2px; }
+            .form-control, .form-select { min-height: 46px; font-size: 16px; }
+            textarea.form-control { min-height: 96px; }
+            #btnSubmitRsvp { min-height: 50px; }
+
+            .font-signature { font-size: clamp(1.9rem, 9vw, 2.4rem); line-height: 1.15; }
+        }
+
+        @media (max-width: 420px) {
+            .glass-panel { padding-inline: 16px; }
+            .logo-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+            .card-elegant { padding-inline: 18px; }
+            .guest-card .d-flex.align-items-start { gap: 12px !important; }
+            .guest-avatar { width: 40px; height: 40px; flex-basis: 40px; font-size: 1rem; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .floating-element, .splash-logo, .btn-gold { animation: none !important; }
+            html { scroll-behavior: auto; }
+        }
+
+
+        /* =======================================================
+           SHOWCASE POLISH — richer, still PUSKOM green/gold
+           ======================================================= */
+        :root {
+            --gold-soft: #f3d99b;
+            --gold-deep: #9a742f;
+            --ink-green: #12241b;
+        }
+        #splash-screen {
+            background:
+                radial-gradient(circle at 50% 42%, rgba(229,193,88,0.14), transparent 22rem),
+                linear-gradient(180deg, #050807, #000);
+        }
+        #cover::after {
+            content: '';
+            position: absolute;
+            inset: 14px;
+            border: 1px solid rgba(243,217,155,0.42);
+            outline: 1px solid rgba(243,217,155,0.14);
+            outline-offset: 6px;
+            pointer-events: none;
+            z-index: 1;
+        }
+        .glass-panel {
+            background: linear-gradient(180deg, rgba(18,36,27,0.62), rgba(18,36,27,0.42));
+            border-color: rgba(243,217,155,0.55);
+            box-shadow: 0 24px 60px rgba(0,0,0,0.46), inset 0 0 0 1px rgba(243,217,155,0.12);
+        }
+        .glass-panel h1 {
+            background: linear-gradient(180deg, #fff8e6, #f3d99b 58%, #c9a45c);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 3px 10px rgba(0,0,0,0.45));
+        }
+        .btn-gold {
+            background: linear-gradient(135deg, #f3d99b, #d9b45f 55%, #a97c32);
+            box-shadow: 0 12px 28px rgba(169,124,50,0.28);
+        }
+        #main-content {
+            background:
+                radial-gradient(circle at 16% 8%, rgba(243,217,155,0.10), transparent 24rem),
+                radial-gradient(circle at 86% 72%, rgba(243,217,155,0.07), transparent 26rem),
+                repeating-linear-gradient(45deg, rgba(243,217,155,0.025) 0 1px, transparent 1px 24px),
+                var(--primary);
+        }
+        .card-elegant {
+            background: linear-gradient(150deg, rgba(255,255,255,0.075), rgba(0,0,0,0.22));
+            border-color: rgba(243,217,155,0.34);
+            box-shadow: 0 22px 48px rgba(0,0,0,0.30), inset 0 0 0 1px rgba(255,255,255,0.03);
+        }
+        .card-elegant h2, .card-elegant h3 { text-wrap: balance; }
+        .countdown-box {
+            background: linear-gradient(180deg, rgba(255,255,255,0.08), rgba(0,0,0,0.16));
+            border-color: rgba(243,217,155,0.55);
+            box-shadow: 0 12px 26px rgba(0,0,0,0.20), inset 0 0 0 1px rgba(243,217,155,0.10);
+        }
+        #countdown-wrapper h4 {
+            grid-column: 1 / -1;
+            text-align: center;
+            margin: 0;
+        }
+        .logo-item {
+            border: 1px solid rgba(44,74,59,0.10);
+            box-shadow: 0 10px 24px rgba(31,54,42,0.10);
+        }
+        .guest-card {
+            background: linear-gradient(145deg, rgba(255,255,255,0.055), rgba(0,0,0,0.12));
+            box-shadow: 0 14px 30px rgba(0,0,0,0.16);
+        }
+        .form-control, .form-select {
+            border-radius: 12px !important;
+            border-color: rgba(243,217,155,0.24) !important;
+        }
+        .form-control:focus, .form-select:focus {
+            border-color: rgba(243,217,155,0.72) !important;
+            box-shadow: 0 0 0 0.2rem rgba(229,193,88,0.16) !important;
+        }
+        @media (max-width: 768px) {
+            #cover::after { inset: 10px; outline-offset: 4px; }
+            .glass-panel { border-radius: 24px; }
+            #countdown-wrapper h4 { font-size: clamp(1.25rem, 6vw, 1.6rem); }
+        }
+
+
+        /* =======================================================
+           V3 — centered cover card + living section backgrounds
+           ======================================================= */
+        #cover {
+            align-items: center;
+            justify-content: center;
+            padding: 28px 18px;
+        }
+        #cover .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: calc(100svh - 56px);
+        }
+        .glass-panel { margin: 0 auto; }
+
+        #main-content > section {
+            position: relative;
+            isolation: isolate;
+            background-size: cover;
+            background-position: center;
+            background-attachment: scroll;
+        }
+        #main-content > section:nth-of-type(1) {
+            background-image:
+                linear-gradient(180deg, rgba(31,54,42,0.90), rgba(31,54,42,0.96)),
+                url('assets/pati_monumen_mobile.png');
+        }
+        #main-content > section:nth-of-type(2) {
+            background-image:
+                radial-gradient(circle at 82% 18%, rgba(243,217,155,0.13), transparent 20rem),
+                linear-gradient(180deg, rgba(31,54,42,0.93), rgba(24,43,34,0.97)),
+                url('assets/pati_monumen.png');
+        }
+        #main-content > section:nth-of-type(3) {
+            background-image:
+                radial-gradient(circle at 12% 8%, rgba(229,193,88,0.20), transparent 18rem),
+                linear-gradient(180deg, rgba(248,250,246,0.96), rgba(240,246,239,0.97)),
+                url('assets/pati_monumen_mobile.png');
+        }
+        #main-content > section:nth-of-type(4) {
+            background-image:
+                radial-gradient(circle at 50% 0%, rgba(243,217,155,0.12), transparent 22rem),
+                linear-gradient(180deg, rgba(24,43,34,0.94), rgba(18,36,27,0.98)),
+                url('assets/pati_monumen.png');
+        }
+        #main-content > section:nth-of-type(5) {
+            background-image:
+                linear-gradient(180deg, rgba(31,54,42,0.92), rgba(18,36,27,0.97)),
+                url('assets/pati_monumen_mobile.png');
+        }
+        #main-content > section::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            z-index: -1;
+            pointer-events: none;
+            background:
+                repeating-linear-gradient(45deg, rgba(243,217,155,0.035) 0 1px, transparent 1px 26px),
+                radial-gradient(circle at 50% 42%, transparent 0 9rem, rgba(243,217,155,0.045) 9.05rem, transparent 9.2rem);
+        }
+        #main-content > section:nth-of-type(3)::before {
+            background:
+                repeating-linear-gradient(45deg, rgba(44,74,59,0.045) 0 1px, transparent 1px 26px),
+                radial-gradient(circle at 50% 20%, transparent 0 8rem, rgba(44,74,59,0.06) 8.05rem, transparent 8.2rem);
+        }
+        @media (max-width: 768px) {
+            #cover { padding: 22px 14px; }
+            #cover .container { min-height: calc(100svh - 44px); }
+            .glass-panel { width: min(94vw, 430px); }
+        }
+
     </style>
 </head>
 <body class="lock-scroll">
@@ -457,7 +717,7 @@
 
                             <form id="formRsvp">
                                 
-                                <input type="hidden" name="tamu_id" value="demo">">
+                                <input type="hidden" name="tamu_id" value="demo">
                                 
                                 <div class="mb-3">
                                     <label class="form-label text-warning" style="font-size: 0.9rem;">Nama Lengkap</label>
